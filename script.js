@@ -1,106 +1,177 @@
 document.addEventListener('DOMContentLoaded', () => {
-  // Mobile Navigation Drawer
-  const mobileMenuBtn = document.getElementById('mobileMenuBtn');
-  const mobileDrawer = document.getElementById('mobileDrawer');
+  const PRODUCTS = [
+    'General Enquiry / Custom Solution',
+    'Product Catalogue Request',
+    'Technical Datasheet Request',
+    'Stairway Mobile Scaffold',
+    'Integral Mobile Scaffold',
+    'Single Width Mobile Scaffold',
+    'Double Width Mobile Scaffold',
+    'Folding Scaffold',
+    'Cantilever Scaffolds',
+    'Bridge Way Mobile Scaffold',
+    'Warehouse Mobile Platform Ladders',
+    'Tiltable Telescopic Tower Ladder',
+    'Self-Supporting Extension Ladders',
+    'Hydraulic Ladders',
+    'Industrial & Step Ladders',
+  ];
 
-  if (mobileMenuBtn && mobileDrawer) {
-    mobileMenuBtn.addEventListener('click', () => {
-      const isExpanded = mobileMenuBtn.getAttribute('aria-expanded') === 'true';
-      mobileMenuBtn.setAttribute('aria-expanded', String(!isExpanded));
-      mobileDrawer.hidden = isExpanded;
-    });
-
-    mobileDrawer.querySelectorAll('a').forEach((link) => {
-      link.addEventListener('click', () => {
-        mobileMenuBtn.setAttribute('aria-expanded', 'false');
-        mobileDrawer.hidden = true;
-      });
-    });
-  }
-
-  // Product Category Filter
-  const filterButtons = document.querySelectorAll('.filter-btn');
-  const productCards = document.querySelectorAll('.product-card');
-
-  filterButtons.forEach((btn) => {
-    btn.addEventListener('click', () => {
-      const filter = btn.dataset.filter;
-
-      filterButtons.forEach((b) => {
-        b.classList.remove('active');
-        b.setAttribute('aria-selected', 'false');
-      });
-      btn.classList.add('active');
-      btn.setAttribute('aria-selected', 'true');
-
-      productCards.forEach((card) => {
-        const match = filter === 'all' || card.dataset.category === filter;
-        card.hidden = !match;
-      });
-    });
+  // Fill every product <select>
+  document.querySelectorAll('.product-select').forEach((sel) => {
+    PRODUCTS.forEach((p) => sel.add(new Option(p, p)));
   });
 
-  // Pre-select product in Enquiry form when clicking "Request Quote" on a product card
-  const productSelect = document.getElementById('productSelect');
-  document.querySelectorAll('.card-link[data-product]').forEach((link) => {
-    link.addEventListener('click', () => {
-      if (!productSelect) return;
-      const targetProduct = link.dataset.product;
-      const optionExists = Array.from(productSelect.options).some(
-        (opt) => opt.value === targetProduct
-      );
-      if (optionExists) {
-        productSelect.value = targetProduct;
+  // Footer year
+  const year = document.getElementById('year');
+  if (year) year.textContent = new Date().getFullYear();
+
+  // Sticky nav shadow
+  const nav = document.getElementById('siteNav');
+  const onScroll = () => nav && nav.classList.toggle('is-scrolled', window.scrollY > 10);
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+
+  // Mobile drawer
+  const burger = document.getElementById('burger');
+  const drawer = document.getElementById('drawer');
+  const setDrawer = (open) => {
+    if (!drawer || !burger) return;
+    drawer.hidden = !open;
+    burger.setAttribute('aria-expanded', String(open));
+    document.body.style.overflow = open ? 'hidden' : '';
+  };
+  burger?.addEventListener('click', () => setDrawer(drawer.hidden));
+  drawer?.querySelectorAll('[data-close-drawer], .drawer__panel > a').forEach((el) =>
+    el.addEventListener('click', () => setDrawer(false))
+  );
+
+  // Product filters
+  const filters = document.querySelectorAll('.filter');
+  const cards = document.querySelectorAll('.product-card');
+  const applyFilter = (value) => {
+    filters.forEach((b) => {
+      const on = b.dataset.filter === value;
+      b.classList.toggle('is-active', on);
+      b.setAttribute('aria-selected', String(on));
+    });
+    cards.forEach((c) => { c.hidden = value !== 'all' && c.dataset.category !== value; });
+  };
+  filters.forEach((b) => b.addEventListener('click', () => applyFilter(b.dataset.filter)));
+  document.querySelectorAll('[data-filter-link]').forEach((a) =>
+    a.addEventListener('click', () => applyFilter(a.dataset.filterLink))
+  );
+
+  // FAQ accordion (one open at a time)
+  const items = document.querySelectorAll('.faq-item');
+  items.forEach((item) => {
+    const q = item.querySelector('.faq-q');
+    const a = item.querySelector('.faq-a');
+    q.addEventListener('click', () => {
+      const willOpen = !item.classList.contains('is-open');
+      items.forEach((other) => {
+        other.classList.remove('is-open');
+        other.querySelector('.faq-q').setAttribute('aria-expanded', 'false');
+        other.querySelector('.faq-a').hidden = true;
+      });
+      if (willOpen) {
+        item.classList.add('is-open');
+        q.setAttribute('aria-expanded', 'true');
+        a.hidden = false;
       }
     });
   });
 
-  // FAQ Accordion
-  const faqTriggers = document.querySelectorAll('.faq-trigger');
-  faqTriggers.forEach((trigger) => {
-    trigger.addEventListener('click', () => {
-      const isExpanded = trigger.getAttribute('aria-expanded') === 'true';
-      const panel = trigger.nextElementSibling;
-      const icon = trigger.querySelector('.faq-icon');
-
-      trigger.setAttribute('aria-expanded', String(!isExpanded));
-      if (panel) panel.hidden = isExpanded;
-      if (icon) icon.textContent = isExpanded ? '+' : '−';
-    });
+  // Enquiry modal
+  const modal = document.getElementById('enquiryModal');
+  const modalForm = document.getElementById('modalForm');
+  let lastFocus = null;
+  const openModal = (product) => {
+    lastFocus = document.activeElement;
+    if (product && modalForm) modalForm.product.value = product;
+    modal.hidden = false;
+    document.body.style.overflow = 'hidden';
+    setTimeout(() => modalForm?.fullName.focus(), 50);
+  };
+  const closeModal = () => {
+    modal.hidden = true;
+    document.body.style.overflow = '';
+    lastFocus?.focus();
+  };
+  document.querySelectorAll('[data-open-modal]').forEach((btn) =>
+    btn.addEventListener('click', (e) => {
+      e.preventDefault();
+      setDrawer(false);
+      openModal(btn.dataset.product);
+    })
+  );
+  modal?.querySelectorAll('[data-close-modal]').forEach((el) => el.addEventListener('click', closeModal));
+  document.addEventListener('keydown', (e) => {
+    if (e.key !== 'Escape') return;
+    if (modal && !modal.hidden) closeModal();
+    if (drawer && !drawer.hidden) setDrawer(false);
   });
 
-  // Enquiry Form Validation & Feedback
-  const enquiryForm = document.getElementById('enquiryForm');
-  const formFeedback = document.getElementById('formFeedback');
-
-  if (enquiryForm && formFeedback) {
-    enquiryForm.addEventListener('submit', (event) => {
-      event.preventDefault();
-      formFeedback.className = 'form-feedback';
-      formFeedback.textContent = '';
-
-      const fullName = enquiryForm.fullName.value.trim();
-      const phone = enquiryForm.phone.value.trim();
-      const email = enquiryForm.email.value.trim();
-      const product = enquiryForm.productSelect.value;
-      const message = enquiryForm.message.value.trim();
-
-      if (!fullName || !phone || !email || !message) {
-        formFeedback.classList.add('error');
-        formFeedback.textContent = 'Please fill in all required fields (*).';
+  // Form handling (front-end only; connect to email/CRM backend when available)
+  const handleForm = (form) => {
+    if (!form) return;
+    const feedback = form.querySelector('.form-feedback');
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      feedback.className = 'form-feedback';
+      const name = form.fullName.value.trim();
+      const phone = form.phone.value.trim();
+      const email = form.email.value.trim();
+      const message = form.message.value.trim();
+      if (!name || !phone || !email || !message) {
+        feedback.classList.add('is-error');
+        feedback.textContent = 'Please fill in all required fields (*).';
         return;
       }
-
-      const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-      if (!emailPattern.test(email)) {
-        formFeedback.classList.add('error');
-        formFeedback.textContent = 'Please enter a valid email address.';
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+        feedback.classList.add('is-error');
+        feedback.textContent = 'Please enter a valid email address.';
         return;
       }
-
-      formFeedback.classList.add('success');
-      formFeedback.textContent = `Thank you, ${fullName}. Your enquiry for "${product}" has been prepared. Our Secunderabad sales team will reach out via ${email} or ${phone}.`;
-      enquiryForm.reset();
+      feedback.classList.add('is-success');
+      feedback.textContent = `Thank you, ${name}. Your enquiry for "${form.product.value}" has been received. Our Secunderabad team will contact you at ${email} or ${phone}.`;
+      form.reset();
     });
+  };
+  handleForm(document.getElementById('enquiryForm'));
+  handleForm(modalForm);
+
+  // Count-up numbers
+  const counters = document.querySelectorAll('[data-count]');
+  const runCount = (el) => {
+    const target = Number(el.dataset.count);
+    const start = performance.now();
+    const step = (t) => {
+      const p = Math.min((t - start) / 1400, 1);
+      el.textContent = Math.round(target * (1 - Math.pow(1 - p, 3)));
+      if (p < 1) requestAnimationFrame(step);
+    };
+    requestAnimationFrame(step);
+  };
+
+  // Reveal on scroll
+  if ('IntersectionObserver' in window) {
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (!entry.isIntersecting) return;
+        const el = entry.target;
+        if (el.dataset.count) runCount(el);
+        else el.classList.add('is-visible');
+        io.unobserve(el);
+      });
+    }, { threshold: 0.15 });
+    document.querySelectorAll('.reveal').forEach((el, i) => {
+      el.style.transitionDelay = `${(i % 4) * 80}ms`;
+      io.observe(el);
+    });
+    counters.forEach((el) => io.observe(el));
+  } else {
+    document.querySelectorAll('.reveal').forEach((el) => el.classList.add('is-visible'));
+    counters.forEach((el) => { el.textContent = el.dataset.count; });
   }
 });

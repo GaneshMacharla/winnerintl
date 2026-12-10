@@ -4,629 +4,551 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Winner International | Aluminium Scaffolding &amp; Height Access Systems</title>
-  <meta name="description" content="Winner International Climbing Systems Pvt. Ltd. — ISO 9001 certified manufacturer of aluminium mobile scaffolds, warehouse platform ladders, telescopic towers, and custom industrial climbing systems in Secunderabad, India.">
+  <meta name="description" content="Winner International Climbing Systems Pvt. Ltd. – ISO 9001 certified manufacturer of aluminium, steel and FRP scaffolding towers, mobile platform ladders and custom climbing systems. Secunderabad, Telangana.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <!-- Top Utility Bar -->
-  <div class="utility-bar">
-    <div class="container utility-inner">
-      <div class="utility-left">
-        <span class="utility-badge">ISO 9001 CERTIFIED</span>
-        <span>Secunderabad, Telangana, India</span>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Reusable SVG illustrations -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <symbol id="ill-tower" viewBox="0 0 120 140">
+        <g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M30 20v100M90 20v100"/><path d="M30 20h60M30 60h60M30 100h60"/>
+          <path d="M30 20l60 40M30 60l60 40" opacity=".45"/>
+          <path d="M22 20h76" stroke-width="5"/><path d="M22 8v12M98 8v12M22 8h76"/>
+          <circle cx="30" cy="128" r="6"/><circle cx="90" cy="128" r="6"/>
+        </g>
+      </symbol>
+      <symbol id="ill-stair" viewBox="0 0 120 140">
+        <g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M20 20v100M100 20v100M20 20h80M20 120h80"/>
+          <path d="M28 112l64-80"/><path d="M36 102h10M46 90h10M56 78h10M66 66h10M76 54h10" opacity=".7"/>
+          <path d="M14 20h92" stroke-width="5"/><path d="M14 6v14M106 6v14M14 6h92"/>
+          <circle cx="20" cy="128" r="6"/><circle cx="100" cy="128" r="6"/>
+        </g>
+      </symbol>
+      <symbol id="ill-platform" viewBox="0 0 120 140">
+        <g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M30 120l30-90M90 120V30M30 30h60"/>
+          <path d="M37 100h50M44 80h46M50 60h40" opacity=".7"/>
+          <path d="M60 30V10h30v20M60 10h30"/>
+          <circle cx="30" cy="128" r="6"/><circle cx="90" cy="128" r="6"/>
+        </g>
+      </symbol>
+      <symbol id="ill-ladder" viewBox="0 0 120 140">
+        <g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M40 130L58 10M80 130L62 10"/>
+          <path d="M44 106h32M48 82h25M52 58h18M55 34h11" opacity=".7"/>
+          <path d="M28 130h20M72 130h20"/>
+        </g>
+      </symbol>
+      <symbol id="ill-telescopic" viewBox="0 0 120 140">
+        <g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M45 118V12M75 118V12M45 12h30"/>
+          <path d="M45 30h30M45 48h30M45 66h30M45 84h30M45 102h30" opacity=".6"/>
+          <path d="M18 118h84M30 118l-12 8M90 118l12 8"/>
+          <circle cx="30" cy="130" r="5"/><circle cx="90" cy="130" r="5"/>
+        </g>
+      </symbol>
+      <symbol id="ill-bridge" viewBox="0 0 120 140">
+        <g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M10 40v80M34 40v80M86 40v80M110 40v80"/>
+          <path d="M10 40h100" stroke-width="5"/><path d="M10 26h100M10 26v14M110 26v14"/>
+          <path d="M10 80h24M86 80h24M10 40l24 40M86 40l24 40" opacity=".5"/>
+          <circle cx="10" cy="128" r="5"/><circle cx="34" cy="128" r="5"/><circle cx="86" cy="128" r="5"/><circle cx="110" cy="128" r="5"/>
+        </g>
+      </symbol>
+      <symbol id="ill-hydraulic" viewBox="0 0 120 140">
+        <g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M30 30h60v12H30z"/><path d="M36 42l48 24M84 42L36 66M36 66l48 24M84 66L36 90" opacity=".7"/>
+          <path d="M20 96h80v14H20z"/><path d="M24 110l-10 16M96 110l10 16"/>
+          <path d="M30 30V16h60v14"/>
+        </g>
+      </symbol>
+      <symbol id="ico-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+      <symbol id="ico-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></symbol>
+      <symbol id="ico-phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3.1 19.5 19.5 0 01-6-6A19.8 19.8 0 012.1 4.2 2 2 0 014.1 2h3a2 2 0 012 1.7c.1.9.4 1.8.7 2.7a2 2 0 01-.5 2.1L8 9.8a16 16 0 006 6l1.3-1.3a2 2 0 012.1-.5c.9.3 1.8.6 2.7.7a2 2 0 011.7 2z"/></symbol>
+      <symbol id="ico-mail" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 6l-10 7L2 6"/></g></symbol>
+      <symbol id="ico-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></g></symbol>
+      <symbol id="ico-shield" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></g></symbol>
+      <symbol id="ico-whatsapp" viewBox="0 0 24 24"><path fill="currentColor" d="M17.5 14.4c-.3-.1-1.8-.9-2-1s-.5-.1-.7.1-.8 1-.9 1.2-.3.2-.6.1a8.1 8.1 0 01-4-3.5c-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6a1.1 1.1 0 00-.8.4 3.4 3.4 0 00-1 2.5 5.9 5.9 0 001.2 3.1 13.5 13.5 0 005.2 4.6c1.9.8 2.7.9 3.6.8a3.1 3.1 0 002-1.4 2.5 2.5 0 00.2-1.4c-.1-.1-.3-.2-.6-.3zM12 21.8a9.9 9.9 0 01-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.9 9.9 0 1112 21.8zM20.5 3.5A11.8 11.8 0 001.9 17.7L.2 24l6.4-1.7A11.8 11.8 0 0012 23.7 11.9 11.9 0 0020.5 3.5z"/></symbol>
+    </defs>
+  </svg>
+
+  <!-- ============ TOP BAR ============ -->
+  <div class="topbar">
+    <div class="topbar__inner">
+      <div class="topbar__group">
+        <a href="tel:+918374049966"><svg class="i"><use href="#ico-phone"/></svg>+91 83740 49966</a>
+        <a href="mailto:sales@winnerintl.com" class="hide-sm"><svg class="i"><use href="#ico-mail"/></svg>sales@winnerintl.com</a>
+        <span class="hide-md"><svg class="i"><use href="#ico-pin"/></svg>Bowenpally, Secunderabad, Telangana</span>
       </div>
-      <div class="utility-right">
-        <a href="tel:+918374049966">+91 83740 49966</a>
-        <span class="sep" aria-hidden="true">/</span>
-        <a href="tel:+918374049977">+91 83740 49977</a>
-        <span class="sep" aria-hidden="true">•</span>
-        <a href="mailto:sales@winnerintl.com">sales@winnerintl.com</a>
+      <div class="topbar__group">
+        <span class="topbar__badge"><svg class="i"><use href="#ico-shield"/></svg>ISO 9001 Certified Manufacturer</span>
       </div>
     </div>
   </div>
 
-  <!-- Sticky Header -->
-  <header class="site-header" id="top">
-    <div class="container header-inner">
-      <a href="#top" class="brand" aria-label="Winner International Home">
-        <svg class="brand-mark" width="38" height="38" viewBox="0 0 38 38" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-          <rect width="38" height="38" rx="8" fill="#0F172A"/>
-          <path d="M9 28L14.5 10H18.5L21 20L23.5 10H27.5L29 28H25L24 17.5L21.5 28H17.5L15 17.5L13 28H9Z" fill="#F8FAFC"/>
-          <rect x="8" y="30.5" width="22" height="2.5" rx="1.25" fill="#F97316"/>
+  <!-- ============ NAV ============ -->
+  <header class="nav" id="siteNav">
+    <div class="nav__inner">
+      <a href="#top" class="brand" aria-label="Winner International home">
+        <svg class="brand__mark" width="40" height="40" viewBox="0 0 40 40" aria-hidden="true">
+          <rect width="40" height="40" rx="9" fill="var(--red)"/>
+          <path d="M9 12l5 17 6-12 6 12 5-17" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
         </svg>
-        <div class="brand-text">
-          <span class="brand-name">WINNER</span>
-          <span class="brand-sub">International Climbing Systems</span>
-        </div>
+        <span class="brand__text"><strong>WINNER</strong><small>International Climbing Systems</small></span>
       </a>
 
-      <nav class="nav-desktop" aria-label="Primary Navigation">
-        <a href="#about">About</a>
-        <a href="#products">Products</a>
-        <a href="#rnd">R&amp;D</a>
-        <a href="#clients">Industries</a>
-        <a href="#faqs">FAQs</a>
-        <a href="#contact">Contact</a>
-      </nav>
-
-      <div class="header-actions">
-        <a href="#contact" class="btn btn-primary btn-sm">Request Quote</a>
-        <button class="mobile-toggle" id="mobileMenuBtn" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobileDrawer">
-          <span></span>
-          <span></span>
-          <span></span>
-        </button>
-      </div>
-    </div>
-
-    <!-- Mobile Navigation Drawer -->
-    <div class="mobile-drawer" id="mobileDrawer" hidden>
-      <nav class="mobile-nav" aria-label="Mobile Navigation">
-        <a href="#about">About Us</a>
-        <a href="#products">Products</a>
-        <a href="#rnd">R&amp;D &amp; Safety</a>
-        <a href="#clients">Industries</a>
-        <a href="#faqs">FAQs</a>
+      <nav class="nav__menu" aria-label="Primary">
+        <a href="#top">Home</a>
+        <div class="nav__dd">
+          <a href="#about">About Us <span class="caret"></span></a>
+          <div class="nav__dd-panel">
+            <a href="#about">Our Company</a>
+            <a href="#why">Why Winner</a>
+            <a href="#rnd">R&amp;D &amp; Safety</a>
+            <a href="#faq">FAQ</a>
+          </div>
+        </div>
+        <div class="nav__dd">
+          <a href="#products">Products <span class="caret"></span></a>
+          <div class="nav__dd-panel">
+            <a href="#products" data-filter-link="scaffolding">Mobile Scaffolding Towers</a>
+            <a href="#products" data-filter-link="platform">Platform &amp; Tower Ladders</a>
+            <a href="#products" data-filter-link="ladders">Industrial &amp; Step Ladders</a>
+            <a href="#products" data-filter-link="all">View All Systems</a>
+          </div>
+        </div>
+        <a href="#industries">Industries</a>
+        <a href="#process">How We Work</a>
         <a href="#contact">Contact Us</a>
-        <a href="#contact" class="btn btn-primary">Request Custom Quote</a>
       </nav>
+
+      <div class="nav__cta">
+        <button class="btn btn--primary btn--sm" data-open-modal>Enquire Now</button>
+        <button class="btn btn--outline btn--sm hide-md" data-open-modal data-product="Product Catalogue Request">Get Catalogue</button>
+        <button class="nav__burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="drawer"><span></span><span></span><span></span></button>
+      </div>
     </div>
   </header>
 
-  <main>
-    <!-- Hero Section -->
-    <section class="hero">
-      <div class="container hero-grid">
-        <div class="hero-content">
-          <div class="eyebrow">
-            <span class="eyebrow-dot"></span>
-            <span>ISO 9001 Certified Height-Safety Manufacturer</span>
-          </div>
-          <h1>Engineered Access Systems for Working Safely at Heights.</h1>
-          <p class="hero-lead">
-            Winner International designs and manufactures high-grade Aluminium Alloy, Steel, and FRP scaffolding towers, mobile platform ladders, and custom climbing systems built to international safety standards.
-          </p>
-          <div class="hero-cta">
-            <a href="#products" class="btn btn-primary btn-lg">Explore Product Range</a>
-            <a href="#contact" class="btn btn-outline btn-lg">Request Technical Quote</a>
-          </div>
-
-          <div class="hero-metrics">
-            <div class="metric">
-              <span class="metric-value">ISO 9001</span>
-              <span class="metric-label">Certified Quality</span>
-            </div>
-            <div class="metric">
-              <span class="metric-value">14+</span>
-              <span class="metric-label">Access Configurations</span>
-            </div>
-            <div class="metric">
-              <span class="metric-value">Al / Steel / FRP</span>
-              <span class="metric-label">Material Options</span>
-            </div>
-          </div>
-        </div>
-
-        <div class="hero-visual">
-          <div class="visual-frame">
-            <img src="assets/images/hero-scaffold.svg" alt="Modular aluminium mobile scaffolding tower engineering diagram" width="800" height="520">
-            <div class="visual-badge">
-              <span class="badge-code">HIGH-GRADE ALLOY</span>
-              <span class="badge-title">Modular Scaffolding &amp; Towers</span>
-              <span class="badge-desc">Locking casters, non-slip decks &amp; full guardrails</span>
-            </div>
-          </div>
-        </div>
+  <!-- Mobile drawer -->
+  <div class="drawer" id="drawer" hidden>
+    <div class="drawer__backdrop" data-close-drawer></div>
+    <aside class="drawer__panel" aria-label="Mobile menu">
+      <div class="drawer__head">
+        <strong>WINNER</strong>
+        <button class="drawer__close" data-close-drawer aria-label="Close menu">&times;</button>
       </div>
-    </section>
-
-    <!-- Product Catalog Section -->
-    <section class="section section-alt" id="products">
-      <div class="container">
-        <div class="section-header">
-          <div>
-            <span class="section-tag">Product Portfolio</span>
-            <h2>Industrial Scaffolding &amp; Ladder Systems</h2>
-            <p class="section-desc">
-              Standard and custom-built height-access equipment engineered for warehouses, factories, aviation, MEP contracting, and commercial maintenance.
-            </p>
-          </div>
-          <div class="filter-tabs" role="tablist" aria-label="Filter products by category">
-            <button class="filter-btn active" type="button" data-filter="all" role="tab" aria-selected="true">All Systems</button>
-            <button class="filter-btn" type="button" data-filter="scaffolding" role="tab" aria-selected="false">Scaffolding Towers</button>
-            <button class="filter-btn" type="button" data-filter="platform" role="tab" aria-selected="false">Platform &amp; Tower Ladders</button>
-            <button class="filter-btn" type="button" data-filter="ladders" role="tab" aria-selected="false">Industrial &amp; Step Ladders</button>
-          </div>
-        </div>
-
-        <div class="product-grid" id="productGrid">
-          <!-- Scaffolding Towers -->
-          <article class="product-card" data-category="scaffolding">
-            <div class="card-top">
-              <span class="card-cat">Scaffolding</span>
-              <span class="card-mat">Aluminium Alloy</span>
-            </div>
-            <h3>Stairway Mobile Scaffold</h3>
-            <p>Inclined internal stairways with handrails for safe, frequent carrying of tools and materials between working platforms.</p>
-            <ul class="card-specs">
-              <li>Walk-through stairway access</li>
-              <li>Lockable swivel caster wheels</li>
-            </ul>
-            <a href="#contact" class="card-link" data-product="Stairway Mobile Scaffold">Request Quote &rarr;</a>
-          </article>
-
-          <article class="product-card" data-category="scaffolding">
-            <div class="card-top">
-              <span class="card-cat">Scaffolding</span>
-              <span class="card-mat">Aluminium Alloy</span>
-            </div>
-            <h3>Integral Mobile Scaffold</h3>
-            <p>Integrated vertical ladder frames built directly into the tower structure for compact footprint and rapid assembly.</p>
-            <ul class="card-specs">
-              <li>Quick-lock spigot joints</li>
-              <li>Anti-slip ribbed rungs</li>
-            </ul>
-            <a href="#contact" class="card-link" data-product="Integral Mobile Scaffold">Request Quote &rarr;</a>
-          </article>
-
-          <article class="product-card" data-category="scaffolding">
-            <div class="card-top">
-              <span class="card-cat">Scaffolding</span>
-              <span class="card-mat">Aluminium Alloy</span>
-            </div>
-            <h3>Single Width Mobile Scaffold</h3>
-            <p>Narrow-aisle rolling tower engineered to pass through standard doorways and operate in tight corridors and plant bays.</p>
-            <ul class="card-specs">
-              <li>Slim single-frame width</li>
-              <li>Outrigger stabilizer support</li>
-            </ul>
-            <a href="#contact" class="card-link" data-product="Single Width Mobile Scaffold">Request Quote &rarr;</a>
-          </article>
-
-          <article class="product-card" data-category="scaffolding">
-            <div class="card-top">
-              <span class="card-cat">Scaffolding</span>
-              <span class="card-mat">Aluminium Alloy</span>
-            </div>
-            <h3>Double Width Mobile Scaffold</h3>
-            <p>Wide dual-platform work deck providing ample room for two technicians, tools, and heavy installation work at height.</p>
-            <ul class="card-specs">
-              <li>Expanded dual-deck work area</li>
-              <li>High load-bearing capacity</li>
-            </ul>
-            <a href="#contact" class="card-link" data-product="Double Width Mobile Scaffold">Request Quote &rarr;</a>
-          </article>
-
-          <article class="product-card" data-category="scaffolding">
-            <div class="card-top">
-              <span class="card-cat">Scaffolding</span>
-              <span class="card-mat">Aluminium Alloy</span>
-            </div>
-            <h3>Folding Scaffold</h3>
-            <p>Hinged base unit that folds flat in seconds for effortless transport in service vans and rapid indoor maintenance deployment.</p>
-            <ul class="card-specs">
-              <li>Tool-free folding base</li>
-              <li>Compact storage profile</li>
-            </ul>
-            <a href="#contact" class="card-link" data-product="Folding Scaffold">Request Quote &rarr;</a>
-          </article>
-
-          <article class="product-card" data-category="scaffolding">
-            <div class="card-top">
-              <span class="card-cat">Scaffolding</span>
-              <span class="card-mat">Aluminium Alloy</span>
-            </div>
-            <h3>Cantilever &amp; Facade Scaffolds</h3>
-            <p>Overhanging and facade-access tower configurations engineered to reach safely over machinery, obstacles, or building projections.</p>
-            <ul class="card-specs">
-              <li>Counterweighted overhang reach</li>
-              <li>Custom span engineering</li>
-            </ul>
-            <a href="#contact" class="card-link" data-product="Cantilever Scaffolds">Request Quote &rarr;</a>
-          </article>
-
-          <article class="product-card" data-category="scaffolding">
-            <div class="card-top">
-              <span class="card-cat">Scaffolding</span>
-              <span class="card-mat">Aluminium Alloy</span>
-            </div>
-            <h3>Bridge Way Mobile Scaffold</h3>
-            <p>Spanning bridge deck connecting twin mobile towers to work cleanly above production lines, conveyors, or fixed obstacles.</p>
-            <ul class="card-specs">
-              <li>Clear-span overhead deck</li>
-              <li>Full perimeter guardrails</li>
-            </ul>
-            <a href="#contact" class="card-link" data-product="Bridge Way Mobile Scaffold">Request Quote &rarr;</a>
-          </article>
-
-          <!-- Platform & Tower Ladders -->
-          <article class="product-card" data-category="platform">
-            <div class="card-top">
-              <span class="card-cat">Platform Ladder</span>
-              <span class="card-mat">Al / Steel</span>
-            </div>
-            <h3>Warehouse Mobile Platform Ladders</h3>
-            <p>Heavy-duty rolling stair ladders with guarded top platforms designed for safe stock picking and inventory access.</p>
-            <ul class="card-specs">
-              <li>360° safety handrail cage</li>
-              <li>Brake-lock rolling base</li>
-            </ul>
-            <a href="#contact" class="card-link" data-product="Warehouse Mobile Platform Ladders">Request Quote &rarr;</a>
-          </article>
-
-          <article class="product-card" data-category="platform">
-            <div class="card-top">
-              <span class="card-cat">Tower Ladder</span>
-              <span class="card-mat">Aluminium Alloy</span>
-            </div>
-            <h3>Tiltable Telescopic Tower Ladder</h3>
-            <p>Winch-assisted extending tower ladder that tilts horizontally for passing through low clearances and doorways.</p>
-            <ul class="card-specs">
-              <li>Smooth rope-and-winch elevation</li>
-              <li>Heavy-duty wheeled chassis</li>
-            </ul>
-            <a href="#contact" class="card-link" data-product="Tiltable Telescopic Tower Ladder">Request Quote &rarr;</a>
-          </article>
-
-          <article class="product-card" data-category="platform">
-            <div class="card-top">
-              <span class="card-cat">Platform Ladder</span>
-              <span class="card-mat">Al / FRP</span>
-            </div>
-            <h3>Self-Supporting Extension Ladders</h3>
-            <p>Freestanding A-frame extension systems with integrated work platforms for environments without wall support.</p>
-            <ul class="card-specs">
-              <li>Independent standing stability</li>
-              <li>Multi-height locking rungs</li>
-            </ul>
-            <a href="#contact" class="card-link" data-product="Self-Supporting Extension Ladders">Request Quote &rarr;</a>
-          </article>
-
-          <article class="product-card" data-category="platform">
-            <div class="card-top">
-              <span class="card-cat">Powered Access</span>
-              <span class="card-mat">Steel / Al</span>
-            </div>
-            <h3>Hydraulic Ladders</h3>
-            <p>Precision hydraulic elevation platforms built for high-reach electrical, street-lighting, and industrial bay servicing.</p>
-            <ul class="card-specs">
-              <li>Controlled hydraulic lift</li>
-              <li>Outrigger leveling jacks</li>
-            </ul>
-            <a href="#contact" class="card-link" data-product="Hydraulic Ladders">Request Quote &rarr;</a>
-          </article>
-
-          <!-- Industrial & Step Ladders -->
-          <article class="product-card" data-category="ladders">
-            <div class="card-top">
-              <span class="card-cat">Industrial Ladders</span>
-              <span class="card-mat">Al / Steel / FRP</span>
-            </div>
-            <h3>Industrial, Commercial &amp; Step Ladders</h3>
-            <p>Complete range of folding ladders, wall-reclining single ladders, extension ladders, and FRP insulated ladders for electrical work.</p>
-            <ul class="card-specs">
-              <li>Domestic to heavy industrial grades</li>
-              <li>Non-conductive FRP options</li>
-            </ul>
-            <a href="#contact" class="card-link" data-product="Industrial & Step Ladders">Request Quote &rarr;</a>
-          </article>
-        </div>
+      <a href="#top">Home</a>
+      <a href="#about">About Us</a>
+      <a href="#products">Products</a>
+      <a href="#rnd">R&amp;D &amp; Safety</a>
+      <a href="#industries">Industries</a>
+      <a href="#process">How We Work</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact">Contact Us</a>
+      <div class="drawer__cta">
+        <button class="btn btn--primary" data-open-modal>Enquire Now</button>
+        <button class="btn btn--outline" data-open-modal data-product="Product Catalogue Request">Get Catalogue</button>
       </div>
-    </section>
+    </aside>
+  </div>
 
-    <!-- About & Quality Standards -->
-    <section class="section" id="about">
-      <div class="container about-grid">
-        <div class="about-copy">
-          <span class="section-tag">About Winner International</span>
-          <h2>Dedicated to the Safety of People Working at Great Heights</h2>
-          <p>
-            Winner International Climbing Systems Pvt. Ltd. is promoted by a team of seasoned professionals with deep experience in designing, manufacturing, and supplying climbing systems tailored to specific customer requirements.
-          </p>
-          <p>
-            As an <strong>ISO 9001 certified</strong> organization, we manufacture access solutions using high-grade <strong>Aluminium Alloy</strong>, as well as <strong>Steel</strong> and <strong>FRP (Fiberglass Reinforced Plastic)</strong>, ensuring dependable strength, corrosion resistance, and operator safety.
-          </p>
-          <div class="about-highlights">
-            <div class="highlight-item">
-              <h4>International Safety Standards</h4>
-              <p>Every tower and ladder is engineered with guardrails, toe-boards, and non-slip rungs for secure elevation.</p>
-            </div>
-            <div class="highlight-item">
-              <h4>Custom-Built Configurations</h4>
-              <p>Our engineering team adapts spans, heights, and base footprints to fit your exact plant or site constraints.</p>
-            </div>
+  <main id="main">
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="top">
+      <div class="hero__glow" aria-hidden="true"></div>
+      <div class="hero__inner">
+        <div class="hero__copy">
+          <p class="hero__kicker"><span class="dot"></span>ISO 9001 Certified · Made in India</p>
+          <h1>Engineered Access Systems.<br><span class="accent">Built for Working Safely at Height.</span></h1>
+          <p class="hero__lede">Winner International designs and manufactures high-grade aluminium alloy, steel and FRP scaffolding towers, mobile platform ladders and custom climbing systems for industry, warehousing, MEP and facility maintenance.</p>
+          <div class="hero__actions">
+            <a href="#products" class="btn btn--primary btn--lg">Explore Products <svg class="i"><use href="#ico-arrow"/></svg></a>
+            <button class="btn btn--ghost btn--lg" data-open-modal data-product="Product Catalogue Request">Request Catalogue</button>
           </div>
-        </div>
-
-        <div class="about-panel">
-          <div class="spec-card">
-            <div class="spec-header">
-              <span class="spec-label">ENGINEERING SPECIFICATIONS</span>
-              <span class="spec-status">ISO 9001</span>
-            </div>
-            <dl class="spec-list">
-              <div class="spec-row">
-                <dt>Primary Materials</dt>
-                <dd>High-Grade Aluminium Alloy, Mild Steel, Insulated FRP</dd>
-              </div>
-              <div class="spec-row">
-                <dt>Scaffold Categories</dt>
-                <dd>Single/Double Width, Stairway, Folding, Cantilever, Bridge</dd>
-              </div>
-              <div class="spec-row">
-                <dt>Ladder Range</dt>
-                <dd>Warehouse Platform, Telescopic Tower, Extension, Step, Hydraulic</dd>
-              </div>
-              <div class="spec-row">
-                <dt>Quality Benchmark</dt>
-                <dd>ISO 9001 Certified Manufacturing &amp; Load Testing</dd>
-              </div>
-              <div class="spec-row">
-                <dt>Headquarters</dt>
-                <dd>Bowenpally, Secunderabad – 500 011, Telangana</dd>
-              </div>
-            </dl>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- R&D Section -->
-    <section class="section section-dark" id="rnd">
-      <div class="container rnd-grid">
-        <div class="rnd-visual">
-          <img src="assets/images/engineering-detail.jpg" alt="Precision-engineered aluminium alloy ladder and scaffold joint hardware with TIG welds" width="800" height="600">
-        </div>
-        <div class="rnd-copy">
-          <span class="section-tag tag-light">Research &amp; Development</span>
-          <h2>Innovation Focused on Safety &amp; Value</h2>
-          <p>
-            Working at great heights carries inherent risks. Our R&amp;D division continuously adopts modern fabrication technologies and structural designs to eliminate hazards while keeping our access systems economical and accessible.
-          </p>
-          <ul class="rnd-list">
-            <li>
-              <strong>Safety-First Structural Design</strong>
-              <span>Rigorous adherence to international height-safety standards across every joint, rung, and locking mechanism.</span>
-            </li>
-            <li>
-              <strong>Special Constructions &amp; Custom Builds</strong>
-              <span>Dedicated R&amp;D support for manufacturing bespoke platforms, bridge spans, and site-specific access towers.</span>
-            </li>
-            <li>
-              <strong>Economical Engineering</strong>
-              <span>Optimizing material efficiency so industrial and commercial teams get certified safety without compromise.</span>
-            </li>
+          <ul class="hero__stats">
+            <li><strong>ISO 9001</strong><span>Certified Quality</span></li>
+            <li><strong><span data-count="14">0</span>+</strong><span>Access Configurations</span></li>
+            <li><strong><span data-count="3">0</span></strong><span>Materials: Al · Steel · FRP</span></li>
+            <li><strong>Custom</strong><span>Site-Specific Builds</span></li>
+          </ul>
+          <ul class="hero__badges">
+            <li><svg class="i"><use href="#ico-check"/></svg>ISO 9001 Certified</li>
+            <li><svg class="i"><use href="#ico-check"/></svg>Load-Tested Designs</li>
+            <li><svg class="i"><use href="#ico-check"/></svg>In-House R&amp;D</li>
           </ul>
         </div>
-      </div>
-    </section>
-
-    <!-- Industries & Clients -->
-    <section class="section" id="clients">
-      <div class="container">
-        <div class="section-header centered">
-          <span class="section-tag">Industries Served</span>
-          <h2>Trusted Across Industrial &amp; Commercial Sectors</h2>
-          <p class="section-desc">
-            Professionals who demand reliable equipment for safe elevated work choose Winner International across core sectors.
-          </p>
-        </div>
-
-        <div class="sector-grid">
-          <div class="sector-card">
-            <span class="sector-num">01</span>
-            <h3>Manufacturing &amp; Plants</h3>
-            <p>Machine maintenance, overhead crane servicing, and assembly-line bridge scaffolds.</p>
+        <div class="hero__media">
+          <div class="hero__frame">
+            <img src="assets/images/engineering-detail.jpg" alt="Precision-welded aluminium ladder hinge and scaffold coupler hardware" width="1200" height="896">
           </div>
-          <div class="sector-card">
-            <span class="sector-num">02</span>
-            <h3>Warehousing &amp; Logistics</h3>
-            <p>High-bay mobile platform ladders for safe order picking and rack management.</p>
+          <div class="hero__float hero__float--a">
+            <span class="hero__float-ico"><svg><use href="#ill-tower"/></svg></span>
+            <div><strong>Mobile Scaffold Towers</strong><small>Locking casters · Guardrails</small></div>
           </div>
-          <div class="sector-card">
-            <span class="sector-num">03</span>
-            <h3>MEP &amp; Contracting</h3>
-            <p>Single and double-width mobile towers for HVAC, electrical, and fire-safety installation.</p>
-          </div>
-          <div class="sector-card">
-            <span class="sector-num">04</span>
-            <h3>Facilities &amp; Infrastructure</h3>
-            <p>Folding scaffolds, telescopic towers, and FRP ladders for commercial buildings and utilities.</p>
+          <div class="hero__float hero__float--b">
+            <strong>Al / Steel / FRP</strong><small>Material options</small>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- FAQs Section -->
-    <section class="section section-alt" id="faqs">
-      <div class="container faq-layout">
-        <div class="faq-intro">
-          <span class="section-tag">Frequently Asked Questions</span>
-          <h2>Answers Before You Specify</h2>
-          <p>
-            Need help choosing between single-width, double-width, or custom cantilever access? Review common questions or send us your working height requirements.
-          </p>
+    <!-- ============ MARQUEE ============ -->
+    <section class="marquee" aria-label="Our product range">
+      <p class="marquee__label">Complete Height-Access Range</p>
+      <div class="marquee__track">
+        <div class="marquee__row">
+          <span>Stairway Mobile Scaffold</span><span>Integral Mobile Scaffold</span><span>Single Width Scaffold</span><span>Double Width Scaffold</span><span>Folding Scaffold</span><span>Cantilever &amp; Facade Scaffold</span><span>Bridge Way Scaffold</span><span>Warehouse Platform Ladders</span><span>Telescopic Tower Ladder</span><span>Extension Ladders</span><span>Hydraulic Ladders</span><span>FRP Insulated Ladders</span>
         </div>
-
-        <div class="faq-list" id="faqList">
-          <div class="faq-item">
-            <button class="faq-trigger" type="button" aria-expanded="true">
-              <span>What materials are Winner International climbing systems made from?</span>
-              <span class="faq-icon" aria-hidden="true">−</span>
-            </button>
-            <div class="faq-panel">
-              <p>Our primary range of mobile scaffolds and ladders is manufactured from high-grade Aluminium Alloy for lightweight strength and corrosion resistance. We also supply climbing systems in Steel and non-conductive FRP (Fiberglass Reinforced Plastic) based on application requirements.</p>
-            </div>
-          </div>
-
-          <div class="faq-item">
-            <button class="faq-trigger" type="button" aria-expanded="false">
-              <span>Can you customize scaffolding or ladders for specific site dimensions?</span>
-              <span class="faq-icon" aria-hidden="true">+</span>
-            </button>
-            <div class="faq-panel" hidden>
-              <p>Yes. Our R&amp;D and manufacturing teams regularly engineer custom-made platforms, bridge-way spans, cantilever overhangs, and specialized industrial ladders tailored to your exact working height, aisle width, and load requirements.</p>
-            </div>
-          </div>
-
-          <div class="faq-item">
-            <button class="faq-trigger" type="button" aria-expanded="false">
-              <span>What is the difference between Single Width and Double Width mobile scaffolds?</span>
-              <span class="faq-icon" aria-hidden="true">+</span>
-            </button>
-            <div class="faq-panel" hidden>
-              <p>Single Width mobile scaffolds feature a narrow footprint designed to fit through standard doorways and tight plant corridors. Double Width scaffolds offer a wider dual-platform deck, giving multiple technicians extra room for tools and heavy installation tasks.</p>
-            </div>
-          </div>
-
-          <div class="faq-item">
-            <button class="faq-trigger" type="button" aria-expanded="false">
-              <span>How do I request a quotation or technical specification?</span>
-              <span class="faq-icon" aria-hidden="true">+</span>
-            </button>
-            <div class="faq-panel" hidden>
-              <p>Use the enquiry form below or call our sales team directly at +91 83740 49966 / +91 83740 49977. Share your required working height, preferred product type, and quantity, and we will respond promptly.</p>
-            </div>
-          </div>
+        <div class="marquee__row" aria-hidden="true">
+          <span>Stairway Mobile Scaffold</span><span>Integral Mobile Scaffold</span><span>Single Width Scaffold</span><span>Double Width Scaffold</span><span>Folding Scaffold</span><span>Cantilever &amp; Facade Scaffold</span><span>Bridge Way Scaffold</span><span>Warehouse Platform Ladders</span><span>Telescopic Tower Ladder</span><span>Extension Ladders</span><span>Hydraulic Ladders</span><span>FRP Insulated Ladders</span>
         </div>
       </div>
     </section>
 
-    <!-- Contact & Enquiry Section -->
-    <section class="section" id="contact">
-      <div class="container contact-grid">
-        <div class="contact-info">
-          <span class="section-tag">Get In Touch</span>
-          <h2>Request a Quote or Technical Consultation</h2>
-          <p class="contact-lead">
-            Speak directly with our team in Secunderabad for standard product pricing, bulk orders, or custom height-access engineering.
-          </p>
+    <!-- ============ ABOUT ============ -->
+    <section class="panel about" id="about">
+      <div class="about__copy reveal">
+        <p class="eyebrow"><span class="eyebrow__bar"></span>About Winner International</p>
+        <h2 class="h2">Dedicated to Safety<br><span class="accent">at Every Height</span></h2>
+        <p>Winner International Climbing Systems Pvt. Ltd. is promoted by a team of seasoned professionals with deep experience in designing, manufacturing and supplying climbing systems tailored to specific customer requirements.</p>
+        <p>As an ISO 9001 certified organisation, we build access solutions from high-grade <strong>aluminium alloy</strong>, <strong>steel</strong> and <strong>FRP (fibreglass reinforced plastic)</strong> for dependable strength, corrosion resistance and operator safety.</p>
+        <ul class="about__list">
+          <li><svg class="i"><use href="#ico-check"/></svg><div><strong>International safety standards</strong><span>Guardrails, toe-boards and non-slip rungs on every tower and ladder.</span></div></li>
+          <li><svg class="i"><use href="#ico-check"/></svg><div><strong>Custom-built configurations</strong><span>Spans, heights and footprints adapted to your plant or site.</span></div></li>
+        </ul>
+        <div class="btn-row">
+          <a href="#products" class="btn btn--primary">View Product Range</a>
+          <a href="#contact" class="btn btn--outline">Talk to Our Team</a>
+        </div>
+      </div>
+      <div class="about__collage reveal">
+        <div class="collage__main"><img src="assets/images/engineering-detail.jpg" alt="Aluminium ladder hinge with TIG welds and scaffold clamp" loading="lazy"></div>
+        <div class="collage__side collage__side--ill"><svg><use href="#ill-stair"/></svg><span>Stairway Mobile Scaffold</span></div>
+        <div class="collage__side collage__side--dark"><svg><use href="#ill-platform"/></svg><span>Warehouse Platform Ladder</span></div>
+        <div class="collage__stat collage__stat--a"><strong>ISO 9001</strong><span>Certified Manufacturing</span></div>
+        <div class="collage__stat collage__stat--b"><strong>14+</strong><span>Access Configurations</span></div>
+      </div>
+    </section>
 
-          <div class="contact-cards">
-            <div class="contact-block">
-              <h3>Registered Office</h3>
-              <p>
-                Winner International Climbing Systems Pvt. Ltd.<br>
-                #307, Modal Towers, Brig. Sayeed Road,<br>
-                Bowenpally, Secunderabad – 500 011, Telangana
-              </p>
-            </div>
+    <!-- ============ WHY ============ -->
+    <section class="panel why" id="why">
+      <div class="sec-head">
+        <div>
+          <p class="eyebrow"><span class="eyebrow__bar"></span>Why Choose Winner</p>
+          <h2 class="h2">Why Industry Teams<br><span class="accent">Choose Winner?</span></h2>
+        </div>
+        <p class="sec-head__lede">Working at height leaves no room for compromise. Here is what goes into every system we build.</p>
+      </div>
+      <div class="why__grid">
+        <article class="why-card reveal"><div class="why-card__top"><span class="tag">Safety</span><span class="num">01</span></div><h3>Safety-First Design</h3><p>Every joint, rung and locking mechanism is designed around international height-safety standards.</p></article>
+        <article class="why-card reveal"><div class="why-card__top"><span class="tag">Quality</span><span class="num">02</span></div><h3>ISO 9001 Manufacturing</h3><p>Certified processes and load testing keep quality consistent from the first unit to the last.</p></article>
+        <article class="why-card reveal"><div class="why-card__top"><span class="tag">Materials</span><span class="num">03</span></div><h3>Aluminium, Steel &amp; FRP</h3><p>Lightweight alloy for mobility, steel for heavy duty and non-conductive FRP for electrical work.</p></article>
+        <article class="why-card reveal"><div class="why-card__top"><span class="tag">Custom</span><span class="num">04</span></div><h3>Built to Your Site</h3><p>Bridge spans, cantilevers and special platforms engineered to your working height and aisle width.</p></article>
+        <article class="why-card reveal"><div class="why-card__top"><span class="tag">R&amp;D</span><span class="num">05</span></div><h3>In-House Engineering</h3><p>Our R&amp;D team keeps adopting modern fabrication methods and structural designs that remove hazards.</p></article>
+        <article class="why-card reveal"><div class="why-card__top"><span class="tag">Value</span><span class="num">06</span></div><h3>Economical Engineering</h3><p>Material-efficient designs give you certified safety at a price that works for your project.</p></article>
+      </div>
+      <div class="cert-strip">
+        <div class="cert-strip__items">
+          <span><svg class="i"><use href="#ico-shield"/></svg>ISO 9001 Certified</span>
+          <span><svg class="i"><use href="#ico-shield"/></svg>Load-Tested Structures</span>
+          <span><svg class="i"><use href="#ico-shield"/></svg>Non-Conductive FRP Options</span>
+        </div>
+        <button class="btn btn--dark" data-open-modal data-product="Technical Datasheet Request">Request Technical Datasheet</button>
+      </div>
+    </section>
 
-            <div class="contact-block">
-              <h3>Direct Contact</h3>
-              <p>
-                <strong>Mobile:</strong> <a href="tel:+918374049966">+91 83740 49966</a>, <a href="tel:+918374049977">+91 83740 49977</a><br>
-                <strong>Telefax:</strong> +91-40-40032455<br>
-                <strong>Email:</strong> <a href="mailto:sales@winnerintl.com">sales@winnerintl.com</a> / <a href="mailto:info@winnerintl.com">info@winnerintl.com</a>
-              </p>
-            </div>
+    <!-- ============ PRODUCTS ============ -->
+    <section class="panel products" id="products">
+      <div class="sec-head">
+        <div>
+          <p class="eyebrow"><span class="eyebrow__bar"></span>Our Products</p>
+          <h2 class="h2">Access Solutions<br><span class="accent">Built for Every Height</span></h2>
+        </div>
+        <div class="sec-head__side">
+          <p class="sec-head__lede">Mobile scaffolding towers, platform and tower ladders, and industrial ladders, in standard and custom builds.</p>
+          <button class="btn btn--primary" data-open-modal data-product="Product Catalogue Request">Get Full Catalogue</button>
+        </div>
+      </div>
+
+      <div class="filters" role="tablist" aria-label="Filter products">
+        <button class="filter is-active" data-filter="all" role="tab" aria-selected="true">All Systems</button>
+        <button class="filter" data-filter="scaffolding" role="tab" aria-selected="false">Scaffolding Towers</button>
+        <button class="filter" data-filter="platform" role="tab" aria-selected="false">Platform &amp; Tower Ladders</button>
+        <button class="filter" data-filter="ladders" role="tab" aria-selected="false">Industrial &amp; Step Ladders</button>
+      </div>
+
+      <div class="product-grid">
+        <article class="product-card" data-category="scaffolding">
+          <div class="product-card__media"><span class="product-card__mat">Aluminium Alloy</span><svg><use href="#ill-stair"/></svg></div>
+          <div class="product-card__body"><h3>Stairway Mobile Scaffold</h3><p class="tagline">Walk-Through. Hands-Free. Safe.</p><p>Inclined internal stairways with handrails for carrying tools and materials between platforms.</p><button class="link-arrow" data-open-modal data-product="Stairway Mobile Scaffold">Request Quote <svg class="i"><use href="#ico-arrow"/></svg></button></div>
+        </article>
+        <article class="product-card" data-category="scaffolding">
+          <div class="product-card__media"><span class="product-card__mat">Aluminium Alloy</span><svg><use href="#ill-tower"/></svg></div>
+          <div class="product-card__body"><h3>Integral Mobile Scaffold</h3><p class="tagline">Compact. Quick-Lock. Rigid.</p><p>Vertical ladder frames built into the tower for a compact footprint and rapid assembly.</p><button class="link-arrow" data-open-modal data-product="Integral Mobile Scaffold">Request Quote <svg class="i"><use href="#ico-arrow"/></svg></button></div>
+        </article>
+        <article class="product-card" data-category="scaffolding">
+          <div class="product-card__media"><span class="product-card__mat">Aluminium Alloy</span><svg><use href="#ill-tower"/></svg></div>
+          <div class="product-card__body"><h3>Single Width Mobile Scaffold</h3><p class="tagline">Narrow. Mobile. Stable.</p><p>Rolling tower that passes through standard doorways and works in tight corridors and plant bays.</p><button class="link-arrow" data-open-modal data-product="Single Width Mobile Scaffold">Request Quote <svg class="i"><use href="#ico-arrow"/></svg></button></div>
+        </article>
+        <article class="product-card" data-category="scaffolding">
+          <div class="product-card__media"><span class="product-card__mat">Aluminium Alloy</span><svg><use href="#ill-tower"/></svg></div>
+          <div class="product-card__body"><h3>Double Width Mobile Scaffold</h3><p class="tagline">Wide Deck. Heavy Duty.</p><p>Dual-platform work deck with room for two technicians, tools and heavy installation work.</p><button class="link-arrow" data-open-modal data-product="Double Width Mobile Scaffold">Request Quote <svg class="i"><use href="#ico-arrow"/></svg></button></div>
+        </article>
+        <article class="product-card" data-category="scaffolding">
+          <div class="product-card__media"><span class="product-card__mat">Aluminium Alloy</span><svg><use href="#ill-ladder"/></svg></div>
+          <div class="product-card__body"><h3>Folding Scaffold</h3><p class="tagline">Fold. Carry. Deploy.</p><p>Hinged base folds flat in seconds for transport in service vans and fast indoor maintenance.</p><button class="link-arrow" data-open-modal data-product="Folding Scaffold">Request Quote <svg class="i"><use href="#ico-arrow"/></svg></button></div>
+        </article>
+        <article class="product-card" data-category="scaffolding">
+          <div class="product-card__media"><span class="product-card__mat">Aluminium Alloy</span><svg><use href="#ill-tower"/></svg></div>
+          <div class="product-card__body"><h3>Cantilever &amp; Facade Scaffolds</h3><p class="tagline">Overhang. Reach. Secure.</p><p>Overhanging configurations that reach safely over machinery, obstacles or building projections.</p><button class="link-arrow" data-open-modal data-product="Cantilever Scaffolds">Request Quote <svg class="i"><use href="#ico-arrow"/></svg></button></div>
+        </article>
+        <article class="product-card" data-category="scaffolding">
+          <div class="product-card__media"><span class="product-card__mat">Aluminium Alloy</span><svg><use href="#ill-bridge"/></svg></div>
+          <div class="product-card__body"><h3>Bridge Way Mobile Scaffold</h3><p class="tagline">Clear Span. Full Guarding.</p><p>A bridge deck linking twin towers to work above production lines, conveyors or fixed obstacles.</p><button class="link-arrow" data-open-modal data-product="Bridge Way Mobile Scaffold">Request Quote <svg class="i"><use href="#ico-arrow"/></svg></button></div>
+        </article>
+        <article class="product-card" data-category="platform">
+          <div class="product-card__media"><span class="product-card__mat">Al / Steel</span><svg><use href="#ill-platform"/></svg></div>
+          <div class="product-card__body"><h3>Warehouse Mobile Platform Ladders</h3><p class="tagline">Pick. Stock. Stay Guarded.</p><p>Rolling stair ladders with guarded top platforms for safe stock picking and inventory access.</p><button class="link-arrow" data-open-modal data-product="Warehouse Mobile Platform Ladders">Request Quote <svg class="i"><use href="#ico-arrow"/></svg></button></div>
+        </article>
+        <article class="product-card" data-category="platform">
+          <div class="product-card__media"><span class="product-card__mat">Aluminium Alloy</span><svg><use href="#ill-telescopic"/></svg></div>
+          <div class="product-card__body"><h3>Tiltable Telescopic Tower Ladder</h3><p class="tagline">Extend. Tilt. Pass Through.</p><p>Winch-assisted tower ladder that tilts horizontally to pass low clearances and doorways.</p><button class="link-arrow" data-open-modal data-product="Tiltable Telescopic Tower Ladder">Request Quote <svg class="i"><use href="#ico-arrow"/></svg></button></div>
+        </article>
+        <article class="product-card" data-category="platform">
+          <div class="product-card__media"><span class="product-card__mat">Al / FRP</span><svg><use href="#ill-ladder"/></svg></div>
+          <div class="product-card__body"><h3>Self-Supporting Extension Ladders</h3><p class="tagline">Freestanding. Multi-Height.</p><p>A-frame extension systems with work platforms for places with no wall to lean on.</p><button class="link-arrow" data-open-modal data-product="Self-Supporting Extension Ladders">Request Quote <svg class="i"><use href="#ico-arrow"/></svg></button></div>
+        </article>
+        <article class="product-card" data-category="platform">
+          <div class="product-card__media"><span class="product-card__mat">Steel / Al</span><svg><use href="#ill-hydraulic"/></svg></div>
+          <div class="product-card__body"><h3>Hydraulic Ladders</h3><p class="tagline">Powered Lift. Precise Reach.</p><p>Hydraulic elevation platforms for electrical, street-lighting and industrial bay servicing.</p><button class="link-arrow" data-open-modal data-product="Hydraulic Ladders">Request Quote <svg class="i"><use href="#ico-arrow"/></svg></button></div>
+        </article>
+        <article class="product-card" data-category="ladders">
+          <div class="product-card__media"><span class="product-card__mat">Al / Steel / FRP</span><svg><use href="#ill-ladder"/></svg></div>
+          <div class="product-card__body"><h3>Industrial, Commercial &amp; Step Ladders</h3><p class="tagline">Non-Conductive. Every Grade.</p><p>Folding, wall-reclining, extension and FRP insulated ladders, from domestic to heavy industrial.</p><button class="link-arrow" data-open-modal data-product="Industrial &amp; Step Ladders">Request Quote <svg class="i"><use href="#ico-arrow"/></svg></button></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ R&D (dark) ============ -->
+    <section class="dark-band" id="rnd">
+      <div class="dark-band__inner">
+        <div class="sec-head sec-head--light">
+          <div>
+            <p class="eyebrow eyebrow--light"><span class="eyebrow__bar"></span>Research &amp; Development</p>
+            <h2 class="h2 h2--light">Innovation Focused<br><span class="accent">on Safety &amp; Value</span></h2>
           </div>
+          <p class="sec-head__lede">Working at height carries real risk. Our R&amp;D division uses modern fabrication and structural design to remove hazards while keeping systems economical.</p>
         </div>
-
-        <div class="contact-form-wrap">
-          <form class="enquiry-form" id="enquiryForm" novalidate>
-            <h3>Quick Enquiry</h3>
-            <div class="form-row">
-              <div class="form-group">
-                <label for="fullName">Full Name *</label>
-                <input type="text" id="fullName" name="fullName" placeholder="Your name" required>
-              </div>
-              <div class="form-group">
-                <label for="company">Company Name</label>
-                <input type="text" id="company" name="company" placeholder="Organization (optional)">
-              </div>
-            </div>
-
-            <div class="form-row">
-              <div class="form-group">
-                <label for="phone">Phone Number *</label>
-                <input type="tel" id="phone" name="phone" placeholder="+91 98XXX XXXXX" required>
-              </div>
-              <div class="form-group">
-                <label for="email">Email Address *</label>
-                <input type="email" id="email" name="email" placeholder="you@company.com" required>
-              </div>
-            </div>
-
-            <div class="form-group">
-              <label for="productSelect">Product Interest</label>
-              <select id="productSelect" name="productSelect">
-                <option value="General Enquiry">General Enquiry / Custom Solution</option>
-                <option value="Stairway Mobile Scaffold">Stairway Mobile Scaffold</option>
-                <option value="Integral Mobile Scaffold">Integral Mobile Scaffold</option>
-                <option value="Single Width Mobile Scaffold">Single Width Mobile Scaffold</option>
-                <option value="Double Width Mobile Scaffold">Double Width Mobile Scaffold</option>
-                <option value="Folding Scaffold">Folding Scaffold</option>
-                <option value="Cantilever Scaffolds">Cantilever Scaffolds</option>
-                <option value="Bridge Way Mobile Scaffold">Bridge Way Mobile Scaffold</option>
-                <option value="Warehouse Mobile Platform Ladders">Warehouse Mobile Platform Ladders</option>
-                <option value="Tiltable Telescopic Tower Ladder">Tiltable Telescopic Tower Ladder</option>
-                <option value="Self-Supporting Extension Ladders">Self-Supporting Extension Ladders</option>
-                <option value="Hydraulic Ladders">Hydraulic Ladders</option>
-                <option value="Industrial & Step Ladders">Industrial &amp; Step Ladders</option>
-              </select>
-            </div>
-
-            <div class="form-group">
-              <label for="message">Working Height &amp; Project Details *</label>
-              <textarea id="message" name="message" rows="4" placeholder="Specify required working height, material preference (Aluminium / Steel / FRP), and location..." required></textarea>
-            </div>
-
-            <button type="submit" class="btn btn-primary btn-full">Submit Enquiry</button>
-            <div class="form-feedback" id="formFeedback" role="status" aria-live="polite"></div>
-          </form>
+        <div class="rnd__grid">
+          <article class="rnd-card reveal"><span class="rnd-card__num">01</span><h3>Safety-First Structural Design</h3><p>Strict adherence to international height-safety standards across every joint, rung and lock.</p></article>
+          <article class="rnd-card reveal"><span class="rnd-card__num">02</span><h3>Special Constructions</h3><p>Dedicated engineering for bespoke platforms, bridge spans and site-specific access towers.</p></article>
+          <article class="rnd-card reveal"><span class="rnd-card__num">03</span><h3>Economical Engineering</h3><p>Optimised material use, so teams get certified safety without overspending.</p></article>
+          <article class="rnd-card reveal"><span class="rnd-card__num">04</span><h3>Specification Support</h3><p>Help choosing between single-width, double-width, cantilever or custom access for your task.</p></article>
         </div>
+      </div>
+    </section>
+
+    <!-- ============ INDUSTRIES ============ -->
+    <section class="panel industries" id="industries">
+      <div class="sec-head">
+        <div>
+          <p class="eyebrow"><span class="eyebrow__bar"></span>Industries We Serve</p>
+          <h2 class="h2">Trusted Across Industrial<br><span class="accent">&amp; Commercial Sectors</span></h2>
+        </div>
+        <p class="sec-head__lede">Professionals who need reliable equipment for safe elevated work choose Winner International.</p>
+      </div>
+      <div class="ind__grid">
+        <a href="#contact" class="ind-tile"><span class="ind-tile__ico"><svg viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M2 21V10l6 4V10l6 4V4h8v17z"/><path d="M6 17h2M11 17h2M16 17h2"/></g></svg></span><h3>Manufacturing &amp; Plants</h3><p>Machine maintenance, crane servicing, assembly-line bridges</p></a>
+        <a href="#contact" class="ind-tile"><span class="ind-tile__ico"><svg viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M2 21V8l10-5 10 5v13"/><path d="M6 21v-9h12v9M6 15h12M6 18h12"/></g></svg></span><h3>Warehousing &amp; Logistics</h3><p>High-bay order picking and rack management</p></a>
+        <a href="#contact" class="ind-tile"><span class="ind-tile__ico"><svg viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></g></svg></span><h3>MEP &amp; Contracting</h3><p>HVAC, electrical and fire-safety installation</p></a>
+        <a href="#contact" class="ind-tile"><span class="ind-tile__ico"><svg viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M4 21V3h10v18M14 9h6v12M2 21h20"/><path d="M7 7h4M7 11h4M7 15h4"/></g></svg></span><h3>Facilities &amp; Buildings</h3><p>Commercial building upkeep and utilities</p></a>
+        <a href="#contact" class="ind-tile"><span class="ind-tile__ico"><svg viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17.8 19.2L16 11l3.5-3.5a2.1 2.1 0 00-3-3L13 8 4.8 6.2l-1.3 1.3L10 11l-3 3H4l-1 1 3 2 2 3 1-1v-3l3-3 3.5 6.5z"/></g></svg></span><h3>Aviation &amp; Hangars</h3><p>Aircraft and hangar maintenance access</p></a>
+        <a href="#contact" class="ind-tile"><span class="ind-tile__ico"><svg viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 21h6M12 17v4M8 3h8l-1 7H9z"/><path d="M12 10v7"/></g></svg></span><h3>Street Lighting &amp; Utilities</h3><p>Hydraulic and FRP access for electrical work</p></a>
+        <a href="#contact" class="ind-tile"><span class="ind-tile__ico"><svg viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M3 9l9-6 9 6v12H3z"/><path d="M9 21v-6h6v6"/></g></svg></span><h3>Commercial Maintenance</h3><p>Malls, offices, hotels and hospitals</p></a>
+        <a href="#contact" class="ind-tile"><span class="ind-tile__ico"><svg viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 00.3 1.8l.1.1a2 2 0 11-2.8 2.8l-.1-.1a1.7 1.7 0 00-1.8-.3 1.7 1.7 0 00-1 1.5V21a2 2 0 11-4 0v-.1a1.7 1.7 0 00-1.1-1.5 1.7 1.7 0 00-1.8.3l-.1.1a2 2 0 11-2.8-2.8l.1-.1a1.7 1.7 0 00.3-1.8 1.7 1.7 0 00-1.5-1H3a2 2 0 110-4h.1a1.7 1.7 0 001.5-1.1 1.7 1.7 0 00-.3-1.8l-.1-.1a2 2 0 112.8-2.8l.1.1a1.7 1.7 0 001.8.3H9a1.7 1.7 0 001-1.5V3a2 2 0 114 0v.1a1.7 1.7 0 001 1.5 1.7 1.7 0 001.8-.3l.1-.1a2 2 0 112.8 2.8l-.1.1a1.7 1.7 0 00-.3 1.8V9a1.7 1.7 0 001.5 1H21a2 2 0 110 4h-.1a1.7 1.7 0 00-1.5 1z"/></g></svg></span><h3>Engineering &amp; Projects</h3><p>Custom access for special site conditions</p></a>
+      </div>
+    </section>
+
+    <!-- ============ PROCESS / SERVICES ============ -->
+    <section class="panel process" id="process">
+      <div class="sec-head">
+        <div>
+          <p class="eyebrow"><span class="eyebrow__bar"></span>How We Work</p>
+          <h2 class="h2">From Requirement<br><span class="accent">to Safe Access</span></h2>
+        </div>
+        <p class="sec-head__lede">Tell us the working height and the job. We recommend, build and supply the right system.</p>
+      </div>
+      <div class="process__grid">
+        <article class="svc-card reveal"><span class="svc-card__badge">Step 01</span><h3>Share Your Requirement</h3><p>Send working height, product type, quantity and site constraints.</p><ul><li><svg class="i"><use href="#ico-check"/></svg>Working height &amp; load</li><li><svg class="i"><use href="#ico-check"/></svg>Aisle and doorway widths</li><li><svg class="i"><use href="#ico-check"/></svg>Indoor or outdoor use</li></ul></article>
+        <article class="svc-card reveal"><span class="svc-card__badge">Step 02</span><h3>Engineering Recommendation</h3><p>Our team proposes a standard or custom configuration with specs.</p><ul><li><svg class="i"><use href="#ico-check"/></svg>Material selection</li><li><svg class="i"><use href="#ico-check"/></svg>Configuration drawings</li><li><svg class="i"><use href="#ico-check"/></svg>Technical quotation</li></ul></article>
+        <article class="svc-card reveal"><span class="svc-card__badge">Step 03</span><h3>Manufacture &amp; Test</h3><p>Built in our ISO 9001 certified processes and checked before dispatch.</p><ul><li><svg class="i"><use href="#ico-check"/></svg>Certified fabrication</li><li><svg class="i"><use href="#ico-check"/></svg>Load testing</li><li><svg class="i"><use href="#ico-check"/></svg>Quality inspection</li></ul></article>
+        <article class="svc-card reveal"><span class="svc-card__badge">Step 04</span><h3>Supply &amp; Support</h3><p>Delivered ready to use, with guidance on safe assembly and use.</p><ul><li><svg class="i"><use href="#ico-check"/></svg>Packed for transport</li><li><svg class="i"><use href="#ico-check"/></svg>Assembly guidance</li><li><svg class="i"><use href="#ico-check"/></svg>After-sales support</li></ul></article>
+      </div>
+      <div class="custom-box">
+        <div>
+          <h4>Need a Custom Access System?</h4>
+          <p>Bridge spans, cantilevers or special platforms: share your drawing or site photos and we will engineer it.</p>
+        </div>
+        <div class="custom-box__actions">
+          <a href="tel:+918374049966" class="custom-box__phone"><svg class="i"><use href="#ico-phone"/></svg>+91 83740 49966</a>
+          <button class="btn btn--primary" data-open-modal data-product="General Enquiry / Custom Solution">Send Inquiry</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <section class="panel faq" id="faq">
+      <div class="faq__head">
+        <p class="eyebrow"><span class="eyebrow__bar"></span>Frequently Asked Questions</p>
+        <h2 class="h2">Answers Before<br><span class="accent">You Specify</span></h2>
+        <p class="sec-head__lede">Not sure whether you need single-width, double-width or custom cantilever access? Start here, or send us your working height.</p>
+        <button class="btn btn--outline" data-open-modal>Ask Our Engineers</button>
+      </div>
+      <div class="faq__list">
+        <div class="faq-item is-open">
+          <button class="faq-q" aria-expanded="true">What materials are Winner International climbing systems made from?<span class="faq-ico"></span></button>
+          <div class="faq-a"><p>Our main range of mobile scaffolds and ladders is made from high-grade aluminium alloy for lightweight strength and corrosion resistance. We also supply systems in steel and non-conductive FRP (fibreglass reinforced plastic), depending on the application.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">Can you customise scaffolding or ladders for specific site dimensions?<span class="faq-ico"></span></button>
+          <div class="faq-a" hidden><p>Yes. Our R&amp;D and manufacturing teams regularly engineer custom platforms, bridge-way spans, cantilever overhangs and special industrial ladders for your exact working height, aisle width and load requirements.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">What is the difference between Single Width and Double Width mobile scaffolds?<span class="faq-ico"></span></button>
+          <div class="faq-a" hidden><p>Single width scaffolds have a narrow footprint that fits through standard doorways and tight plant corridors. Double width scaffolds have a wider deck, giving several technicians room for tools and heavier installation work.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">When should I choose an FRP ladder?<span class="faq-ico"></span></button>
+          <div class="faq-a" hidden><p>Choose FRP (fibreglass) ladders for electrical work or anywhere near live conductors, because FRP is non-conductive. Aluminium is lighter and ideal for general maintenance away from electrical hazards.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">How do I request a quotation or technical specification?<span class="faq-ico"></span></button>
+          <div class="faq-a" hidden><p>Use the enquiry form on this page or call our sales team on +91 83740 49966 / +91 83740 49977. Share your working height, product type and quantity, and we will respond promptly.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="panel contact" id="contact">
+      <div class="contact__info">
+        <p class="eyebrow"><span class="eyebrow__bar"></span>Get In Touch</p>
+        <h2 class="h2">Request a Quote or<br><span class="accent">Technical Consultation</span></h2>
+        <p class="sec-head__lede">Speak directly with our team in Secunderabad about standard pricing, bulk orders or custom height-access engineering.</p>
+        <div class="contact__cards">
+          <div class="contact-card"><span class="contact-card__ico"><svg class="i"><use href="#ico-pin"/></svg></span><div><strong>Registered Office</strong><p>Winner International Climbing Systems Pvt. Ltd.<br>#307, Modal Towers, Brig. Sayeed Road,<br>Bowenpally, Secunderabad – 500 011, Telangana</p></div></div>
+          <div class="contact-card"><span class="contact-card__ico"><svg class="i"><use href="#ico-phone"/></svg></span><div><strong>Call Us</strong><p><a href="tel:+918374049966">+91 83740 49966</a>, <a href="tel:+918374049977">+91 83740 49977</a><br>Telefax: +91-40-40032455</p></div></div>
+          <div class="contact-card"><span class="contact-card__ico"><svg class="i"><use href="#ico-mail"/></svg></span><div><strong>Email</strong><p><a href="mailto:sales@winnerintl.com">sales@winnerintl.com</a><br><a href="mailto:info@winnerintl.com">info@winnerintl.com</a></p></div></div>
+        </div>
+      </div>
+      <form class="form-card" id="enquiryForm" novalidate>
+        <h3>Quick Enquiry</h3>
+        <p class="form-card__sub">We usually reply within one working day.</p>
+        <div class="form-row">
+          <label>Full Name *<input name="fullName" type="text" autocomplete="name" required></label>
+          <label>Company Name<input name="company" type="text" autocomplete="organization"></label>
+        </div>
+        <div class="form-row">
+          <label>Phone Number *<input name="phone" type="tel" autocomplete="tel" required></label>
+          <label>Email Address *<input name="email" type="email" autocomplete="email" required></label>
+        </div>
+        <label>Product Interest
+          <select name="product" class="product-select"></select>
+        </label>
+        <label>Working Height &amp; Project Details *<textarea name="message" rows="4" required placeholder="e.g. 8 m working height, double width, 4 units, indoor plant"></textarea></label>
+        <button type="submit" class="btn btn--primary btn--block">Submit Enquiry <svg class="i"><use href="#ico-arrow"/></svg></button>
+        <p class="form-feedback" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <!-- ============ CTA BAND ============ -->
+    <section class="cta-band">
+      <div class="cta-band__inner">
+        <p class="cta-band__kicker">Your Partner for Scaffolding &amp; Height-Access Systems</p>
+        <h2>Safe, certified access systems for industrial and commercial work,<br><span>engineered to your exact working height.</span></h2>
+        <div class="cta-band__actions">
+          <button class="btn btn--white btn--lg" data-open-modal>Request Quote</button>
+          <a href="tel:+918374049966" class="btn btn--ghost btn--lg">Speak with Our Experts</a>
+          <button class="btn btn--ghost btn--lg" data-open-modal data-product="Product Catalogue Request">Get Catalogue</button>
+        </div>
+        <ul class="cta-band__stats">
+          <li><strong>ISO 9001</strong><span>Certified Quality</span></li>
+          <li><strong>14+</strong><span>Access Configurations</span></li>
+          <li><strong>Al · Steel · FRP</strong><span>Material Options</span></li>
+          <li><strong>Custom</strong><span>Engineered Builds</span></li>
+        </ul>
       </div>
     </section>
   </main>
 
-  <!-- Footer -->
-  <footer class="site-footer">
-    <div class="container footer-grid">
-      <div class="footer-brand">
-        <div class="brand-text">
-          <span class="brand-name">WINNER INTERNATIONAL</span>
-          <span class="brand-sub">Climbing Systems Pvt. Ltd.</span>
-        </div>
-        <p>ISO 9001 certified manufacturer of aluminium scaffolding towers, mobile platform ladders, and industrial height-access systems.</p>
-      </div>
-
-      <div class="footer-col">
-        <h4>Navigation</h4>
-        <ul>
-          <li><a href="#about">About Us</a></li>
-          <li><a href="#products">Products</a></li>
-          <li><a href="#rnd">R&amp;D &amp; Safety</a></li>
-          <li><a href="#clients">Industries</a></li>
-          <li><a href="#faqs">FAQs</a></li>
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__brand">
+        <a href="#top" class="brand brand--light">
+          <svg class="brand__mark" width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="9" fill="var(--red)"/><path d="M9 12l5 17 6-12 6 12 5-17" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span class="brand__text"><strong>WINNER</strong><small>International Climbing Systems</small></span>
+        </a>
+        <p>ISO 9001 certified manufacturer of aluminium scaffolding towers, mobile platform ladders and industrial height-access systems.</p>
+        <ul class="footer__contact">
+          <li><svg class="i"><use href="#ico-pin"/></svg>#307, Modal Towers, Brig. Sayeed Road, Bowenpally, Secunderabad – 500 011</li>
+          <li><svg class="i"><use href="#ico-phone"/></svg><a href="tel:+918374049966">+91 83740 49966</a></li>
+          <li><svg class="i"><use href="#ico-mail"/></svg><a href="mailto:sales@winnerintl.com">sales@winnerintl.com</a></li>
         </ul>
       </div>
-
-      <div class="footer-col">
-        <h4>Key Systems</h4>
-        <ul>
-          <li><a href="#products">Stairway Mobile Scaffold</a></li>
-          <li><a href="#products">Single &amp; Double Width Scaffolds</a></li>
-          <li><a href="#products">Folding &amp; Cantilever Scaffolds</a></li>
-          <li><a href="#products">Warehouse Platform Ladders</a></li>
-          <li><a href="#products">Telescopic &amp; Hydraulic Ladders</a></li>
-        </ul>
+      <div class="footer__col">
+        <h4>Company</h4>
+        <a href="#about">About Winner</a><a href="#why">Why Choose Us</a><a href="#rnd">R&amp;D &amp; Safety</a><a href="#industries">Industries</a><a href="#process">How We Work</a><a href="#faq">FAQ</a><a href="#contact">Contact Us</a>
       </div>
-
-      <div class="footer-col">
-        <h4>Secunderabad Office</h4>
-        <p>#307, Modal Towers, Brig. Sayeed Road, Bowenpally, Secunderabad – 500 011</p>
-        <p><a href="mailto:sales@winnerintl.com">sales@winnerintl.com</a></p>
-        <p><a href="tel:+918374049966">+91 83740 49966</a></p>
+      <div class="footer__col">
+        <h4>Products</h4>
+        <a href="#products">Stairway Mobile Scaffold</a><a href="#products">Single &amp; Double Width Scaffolds</a><a href="#products">Folding &amp; Cantilever Scaffolds</a><a href="#products">Bridge Way Scaffold</a><a href="#products">Warehouse Platform Ladders</a><a href="#products">Telescopic &amp; Hydraulic Ladders</a><a href="#products">FRP &amp; Step Ladders</a>
+      </div>
+      <div class="footer__col footer__col--cta">
+        <h4>Need a Quote?</h4>
+        <p>Share your working height and requirement. Our team will get back to you promptly.</p>
+        <button class="btn btn--primary" data-open-modal>Enquire Now</button>
+        <a class="footer__wa" href="https://wa.me/918374049966?text=Hello%20Winner%20International%2C%20I%20would%20like%20a%20quote." target="_blank" rel="noopener"><svg class="i"><use href="#ico-whatsapp"/></svg>Chat on WhatsApp</a>
       </div>
     </div>
-    <div class="container footer-bottom">
-      <p>&copy; <span id="yearNow">2026</span> Winner International Climbing Systems Pvt. Ltd. All Rights Reserved.</p>
+    <div class="footer__bottom">
+      <p>&copy; <span id="year">2026</span> Winner International Climbing Systems Pvt. Ltd. All rights reserved.</p>
+      <p>Secunderabad, Telangana, India</p>
     </div>
   </footer>
+
+  <!-- Floating actions -->
+  <a class="float-wa" href="https://wa.me/918374049966?text=Hello%20Winner%20International%2C%20I%20would%20like%20a%20quote." target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg><use href="#ico-whatsapp"/></svg></a>
+  <button class="float-enquire" data-open-modal><svg class="i"><use href="#ico-phone"/></svg>Enquire Now</button>
+
+  <!-- Enquiry modal -->
+  <div class="modal" id="enquiryModal" hidden>
+    <div class="modal__backdrop" data-close-modal></div>
+    <div class="modal__dialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal__close" data-close-modal aria-label="Close">&times;</button>
+      <p class="eyebrow"><span class="eyebrow__bar"></span>Request Quote</p>
+      <h3 id="modalTitle">Tell us what you need</h3>
+      <form id="modalForm" novalidate>
+        <div class="form-row">
+          <label>Full Name *<input name="fullName" type="text" autocomplete="name" required></label>
+          <label>Phone Number *<input name="phone" type="tel" autocomplete="tel" required></label>
+        </div>
+        <label>Email Address *<input name="email" type="email" autocomplete="email" required></label>
+        <label>Product Interest<select name="product" class="product-select"></select></label>
+        <label>Requirement Details *<textarea name="message" rows="3" required placeholder="Working height, quantity, site details"></textarea></label>
+        <button type="submit" class="btn btn--primary btn--block">Send Enquiry</button>
+        <p class="form-feedback" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </div>
 
   <script src="script.js"></script>
 </body>
