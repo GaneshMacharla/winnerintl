@@ -435,3 +435,12 @@ textarea { resize: vertical; }
   .float-enquire { display: none; }
   .dark-band__inner { padding: 64px var(--pad); }
 }
+
+/* ---------- Real product photos ---------- */
+.product-card__media--photo { height: 280px; background: #fff; padding: 46px 18px 14px; }
+.product-card__media--photo::before { display: none; }
+.product-card__media--photo img { position: relative; width: 100%; height: 100%; object-fit: contain; border-radius: 10px; transition: transform .5s var(--ease); }
+.product-card:hover .product-card__media--photo img { transform: scale(1.05); }
+.collage__side--photo { padding: 0; overflow: hidden; }
+.collage__side--photo img { width: 100%; height: 100%; object-fit: cover; }
+.collage__main img { object-position: center; }
