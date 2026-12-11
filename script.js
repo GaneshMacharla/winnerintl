@@ -112,7 +112,8 @@ document.addEventListener('DOMContentLoaded', () => {
     if (drawer && !drawer.hidden) setDrawer(false);
   });
 
-  // Form handling (front-end only; connect to email/CRM backend when available)
+  // Every enquiry goes to WhatsApp: build the message and open the chat
+  const WHATSAPP_NUMBER = '918374049966';
   const handleForm = (form) => {
     if (!form) return;
     const feedback = form.querySelector('.form-feedback');
@@ -120,21 +121,28 @@ document.addEventListener('DOMContentLoaded', () => {
       e.preventDefault();
       feedback.className = 'form-feedback';
       const name = form.fullName.value.trim();
-      const phone = form.phone.value.trim();
-      const email = form.email.value.trim();
+      if (!name) {
+        feedback.classList.add('is-error');
+        feedback.textContent = 'Please enter your name.';
+        form.fullName.focus();
+        return;
+      }
+      const company = form.company ? form.company.value.trim() : '';
       const message = form.message.value.trim();
-      if (!name || !phone || !email || !message) {
-        feedback.classList.add('is-error');
-        feedback.textContent = 'Please fill in all required fields (*).';
-        return;
-      }
-      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
-        feedback.classList.add('is-error');
-        feedback.textContent = 'Please enter a valid email address.';
-        return;
-      }
+      const lines = [
+        'Hello Winner International,',
+        '',
+        `Name: ${name}`,
+        company ? `Company: ${company}` : null,
+        `Product: ${form.product.value}`,
+        message ? `Details: ${message}` : null,
+      ].filter((l) => l !== null);
+      const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(lines.join('\n'))}`;
+      const win = window.open(url, '_blank');
+      if (win) win.opener = null;
+      else window.location.href = url;
       feedback.classList.add('is-success');
-      feedback.textContent = `Thank you, ${name}. Your enquiry for "${form.product.value}" has been received. Our Secunderabad team will contact you at ${email} or ${phone}.`;
+      feedback.textContent = 'Opening WhatsApp… tap Send there to reach our team.';
       form.reset();
     });
   };
